@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <meta name="description" content="Meet Angel Kim Dimasilan, an Information Technology student.">
+  <title>My Personal Portfolio | Angel Kim Dimasilan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="My Portfolio home">
+        <span class="brand-mark" aria-hidden="true">a.</span>
+        <span>My Portfolio</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="primary-menu">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About Me</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"></path>
+          </svg>
+          <span class="sr-only">Toggle color theme</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-decoration hero-decoration-one" aria-hidden="true"></div>
+      <div class="hero-decoration hero-decoration-two" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span> Welcome to my corner of the web</p>
+          <h1 id="hero-title">Hello, I'm <span> Angel Kim Dimasilan.</span></h1>
+          <p class="hero-subtitle">College Student <span aria-hidden="true">|</span> Future IT Professional</p>
+          <p class="hero-intro">I’m an Information Technology student who loves learning how technology can make everyday life a little better. I’m building my skills one curious question at a time.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">A little about me <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-note"><span class="availability-dot" aria-hidden="true"></span> Always learning, always growing</p>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About Me"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">A bit about me</p>
+          <h2 id="about-title">The person behind <span>the screen.</span></h2>
+          <p>Still figuring things out, and enjoying every step of the journey.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card about-quote reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>I believe the best way to learn is to stay curious, be patient with yourself, and keep showing up.</p>
+            <div class="quote-author">
+              <span class="mini-avatar" aria-hidden="true">AM</span>
+              <span><strong>Angel Kim Dimasilan</strong><small>Student &amp; lifelong learner</small></span>
+            </div>
+            <span class="quote-flower" aria-hidden="true">✿</span>
+          </div>
+
+          <div class="about-details reveal">
+            <p class="about-lead">Hi, I’m Angel Kim! I’m a college student working toward a degree in Information Technology. I enjoy turning new ideas into things I can see, use, and learn from.</p>
+            <div class="about-facts">
+              <article class="fact-item">
+                <span class="fact-icon" aria-hidden="true">01</span>
+                <div><h3>My background</h3><p>Studying BS Information Technology and building a strong foundation in web development, programming, and databases.</p></div>
+              </article>
+              <article class="fact-item">
+                <span class="fact-icon" aria-hidden="true">02</span>
+                <div><h3>Outside the classroom</h3><p>You’ll find me reading, watching and listening to music.</p></div>
+              </article>
+              <article class="fact-item">
+                <span class="fact-icon" aria-hidden="true">03</span>
+                <div><h3>Where I’m headed</h3><p>My goal is to grow into a thoughtful IT professional who creates useful, accessible, and people-first technology.</p></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">What I'm learning</p>
+          <h2 id="skills-title">A work in <span>progress.</span></h2>
+          <p>These are skills I’m developing through classes, practice, and plenty of curiosity.</p>
+        </div>
+
+        <div class="skills-layout">
+          <article class="skills-card reveal">
+            <div class="skills-card-heading">
+              <span class="skill-heading-icon" aria-hidden="true">&lt;/&gt;</span>
+              <div><h3>Technical skills</h3><p>Learning by doing</p></div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item" style="--level: 59%"><div class="skill-label"><span>HTML</span><span>50%</span></div><div class="skill-track" role="progressbar" aria-label="HTML skill level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span></span></div></div>
+              <div class="skill-item" style="--level: 40%"><div class="skill-label"><span>CSS</span><span>40%</span></div><div class="skill-track" role="progressbar" aria-label="CSS skill level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><span></span></div></div>
+              <div class="skill-item" style="--level: 40%"><div class="skill-label"><span>JavaScript</span><span>40%</span></div><div class="skill-track" role="progressbar" aria-label="JavaScript skill level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><span></span></div></div>
+              <div class="skill-item" style="--level: 30%"><div class="skill-label"><span>Python</span><span>30%</span></div><div class="skill-track" role="progressbar" aria-label="Python skill level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30"><span></span></div></div>
+              <div class="skill-item" style="--level: 40%"><div class="skill-label"><span>Java</span><span>40%</span></div><div class="skill-track" role="progressbar" aria-label="Java skill level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><span></span></div></div>
+              <div class="skill-item" style="--level: 30%"><div class="skill-label"><span>MySQL</span><span>30%</span></div><div class="skill-track" role="progressbar" aria-label="MySQL skill level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30"><span></span></div></div>
+            </div>
+          </article>
+
+          <article class="skills-card personal-skills-card reveal">
+            <div class="skills-card-heading">
+              <span class="skill-heading-icon soft-icon" aria-hidden="true">♡</span>
+              <div><h3>People skills</h3><p>How I show up</p></div>
+            </div>
+            <div class="personal-skill-list">
+              <span class="personal-skill">Communication <span>✿</span></span>
+              <span class="personal-skill">Flexible <span>✿</span></span>
+              <span class="personal-skill">Organize <span>✿</span></span>
+              <span class="personal-skill">Time management <span>✿</span></span>
+              <span class="personal-skill">Adaptability <span>✿</span></span>
+            </div>
+            <div class="skills-note"><span aria-hidden="true">✦</span> The best skill is staying open to learning something new.</div>
+          </article>
+        </div>
+        <p class="skills-footnote reveal">Skill levels are personal estimates—feel free to update them as you grow.</p>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">My learning journey</p>
+          <h2 id="education-title">Currently <span>in class.</span></h2>
+          <p>Every class is another step toward the work I hope to do.</p>
+        </div>
+        <div class="education-card reveal">
+          <div class="education-marker" aria-hidden="true"><span>✿</span></div>
+          <div class="education-content">
+            <div class="education-topline"><span class="education-status"><span></span> Currently studying</span><span class="education-year">Academic Year 2025–2026</span></div>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p class="education-school">Eastern Visayas State University Carigara Campus <span aria-hidden="true">·</span>Carigara</p>
+            <div class="education-tags"><span>BSIT</span><span>Year Level: 3nd Year</span><span>Expected graduation: 2028</span></div>
+            <p class="education-description">Exploring the foundations of computing, software development, and the many ways technology can solve real-world problems.</p>
+          </div>
+          <div class="education-decoration" aria-hidden="true">01</div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Let’s connect</p>
+          <h2 id="contact-title">Have a question? <span>Say hello.</span></h2>
+          <p>I’m always happy to meet new people and talk about learning, ideas, and opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Find me around the web</h3>
+            <p class="contact-intro">Feel free to reach out or follow along with my learning journey.</p>
+            <a class="contact-detail" href="mailto:alex.morgan@example.com">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              <span><small>Email me</small><strong>angelkimdimasilan@gmail.com</strong></span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-detail" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon contact-icon-facebook" aria-hidden="true">f</span>
+              <span><small>Facebook</small><strong>Visit my profile</strong></span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-detail" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon contact-icon-github" aria-hidden="true">⌘</span>
+              <span><small>GitHub</small><strong>See what I'm learning</strong></span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="contact-detail location-detail">
+              <span class="contact-icon" aria-hidden="true">⌖</span>
+              <span><small>Based in</small><strong>Your City, Your Country</strong></span>
+            </div>
+            <div class="contact-sticker" aria-hidden="true">Thanks for<br>stopping by! <span>♡</span></div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <h3>Drop me a note</h3>
+            <p class="form-intro">Fill in the details below and I’ll be in touch.</p>
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="full-name">Full name</label>
+                  <input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Your name" required minlength="2">
+                  <small class="field-error" id="name-error"></small>
+                </div>
+                <div class="form-field">
+                  <label for="email">Email address</label>
+                  <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                  <small class="field-error" id="email-error"></small>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" placeholder="What would you like to talk about?" required minlength="3">
+                <small class="field-error" id="subject-error"></small>
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required minlength="10"></textarea>
+                <small class="field-error" id="message-error"></small>
+              </div>
+              <button class="button button-primary submit-button" type="submit">Send message <span aria-hidden="true">↗</span></button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">a.</span><span>Angel Kim Dimasilan</span></a>
+      <p>Made with care, curiosity &amp; a little pink. <span aria-hidden="true">♡</span></p>
+      <div class="footer-right">
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Fb</a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">Gh</a>
+          <a href="mailto:alex.morgan@example.com" aria-label="Email">✉</a>
+        </div>
+        <small>© <span id="current-year">2026</span>  Angel Kim Dimasilan. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+</body>
+</html>
