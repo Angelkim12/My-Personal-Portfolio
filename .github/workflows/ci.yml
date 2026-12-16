@@ -1,0 +1,51 @@
+
+name: Portfolio CI
+
+on:
+  push:
+    branches:
+      - develop
+
+  pull_request:
+    branches:
+      - develop
+
+permissions:
+  contents: read
+
+jobs:
+  portfolio-check:
+    name: Check Portfolio Website
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check Required Files
+        run: |
+          test -f index.html
+          test -f css/style.css
+          test -f js/script.js
+          echo "All required website files exist."
+
+      - name: Check JavaScript Syntax
+        run: node --check js/script.js
+
+      - name: Check HTML File
+        run: |
+          test -s index.html
+          echo "HTML file exists and is not empty."
+
+      - name: Check CSS File
+        run: |
+          test -s css/style.css
+          echo "CSS file exists and is not empty."
+
+      - name: CI Completed
+        run: echo "All portfolio checks passed!"
